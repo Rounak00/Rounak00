@@ -9,10 +9,19 @@
 </p>
 
 <p align="center">
-  <img src="./about.svg" width="100%" alt="About me: working as Full Stack Developer at Marko & Brando; learning and exploring software engineering and corporate life of different states; ask me about problem solving and preparation, software development and system design, and educational help; email mukherjeerounak10@gmail.com; connect on LinkedIn, LeetCode, GeeksforGeeks, Telegram and Email" />
+  <img src="./about.svg" width="100%" alt="About me: working as Full Stack Developer at Marko & Brando; learning and exploring software engineering and corporate life of different states; ask me about problem solving and preparation, software development and system design, and educational help; email mukherjeerounak10@gmail.com" />
 </p>
 <!-- <img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGpwcXQ4ZTF5ODU1eWRheW41djVzNjBiYXA4NWZ2cXp4aHlvcDNjeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" > -->
 
+<img src="./connect.svg" width="100%" alt="connect" />
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/rounak00/" target="_blank"><img src="./btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/Rounak_007/" target="_blank"><img src="./btn-leetcode.svg" height="44" alt="LeetCode" /></a>
+  <a href="https://auth.geeksforgeeks.org/user/mukherjeerounak10/practice/" target="_blank"><img src="./btn-gfg.svg" height="44" alt="GeeksforGeeks" /></a>
+  <a href="https://t.me/Ghost0078" target="_blank"><img src="./btn-telegram.svg" height="44" alt="Telegram" /></a>
+  <a href="mailto:mukherjeerounak10@gmail.com"><img src="./btn-gmail.svg" height="44" alt="Email" /></a>
+</p>
 <br>
 
 ## 🚀 Languages and Tools
