@@ -2,27 +2,17 @@
   <img src="./header.svg" width="100%" alt="Rounak Mukherjee — Software Engineer · Problem Solver · System Architect" />
 </p>
 <br>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rounak00&label=Profile%20views&color=0e75b6&style=flat" alt="rounak00" /> </p>
-<br>
-<span><img src="https://img.shields.io/badge/ghost-000?style=for-the-badge&logo=ghost&logoColor=%23F7DF1E" alt="Ghost Badge" /></span>
-<span><a href="https://rounak00.netlify.app/"  target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Porfolio" /></a></span>
-<br>
+<p>
+  <img align="right" src="https://komarev.com/ghpvc/?username=rounak00&label=Profile%20views&color=0386B2&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/ghost-000?style=for-the-badge&logo=ghost&logoColor=%23F7DF1E" alt="Ghost Badge" />
+  <a href="https://rounak00.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>
+</p>
+
+<p align="center">
+  <img src="./about.svg" width="100%" alt="About me: completed Master's in Computer Application; learning DSA and Software Engineering; projects at github.com/Rounak00; ask me about DSA, JS/TS development and educational help; email mukherjeerounak10@gmail.com" />
+</p>
 <!-- <img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGpwcXQ4ZTF5ODU1eWRheW41djVzNjBiYXA4NWZ2cXp4aHlvcDNjeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" > -->
-
-## 🙋‍♂️About Me
-
-- 🔭 I have  completed **Master's** in **Computer Application**
-
-- 🌱 I’m currently learning **DSA and Software Engineering**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Rounak00](https://github.com/Rounak00)
-
-- 💬 Ask me about **DSA, JS/TS Development and Educational Help**
-
-- 📫 How to reach me **mukherjeerounak10@gmail.com**
-
-- ⚡ Fun fact **I am always like to interact with new people and technologies. ;)**
-<br><br>
+<br>
 
 ## ❤Connect with me 
 <p align="left">
