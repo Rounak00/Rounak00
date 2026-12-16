@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./about.svg" width="100%" alt="About me: completed Master's in Computer Application; learning DSA and Software Engineering; projects at github.com/Rounak00; ask me about DSA, JS/TS development and educational help; email mukherjeerounak10@gmail.com" />
+  <img src="./about.svg" width="100%" alt="About me: completed Master's in Computer Application; learning DSA and Software Engineering; projects at github.com/Rounak00; ask me about problem solving and preparation, software development and system design, and educational help; email mukherjeerounak10@gmail.com" />
 </p>
 <!-- <img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGpwcXQ4ZTF5ODU1eWRheW41djVzNjBiYXA4NWZ2cXp4aHlvcDNjeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" > -->
 <br>
