@@ -9,27 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="./about.svg" width="100%" alt="About me: completed Master's in Computer Application; learning DSA and Software Engineering; projects at github.com/Rounak00; ask me about problem solving and preparation, software development and system design, and educational help; email mukherjeerounak10@gmail.com" />
+  <img src="./about.svg" width="100%" alt="About me: working as Full Stack Developer at Marko & Brando; learning and exploring software engineering and corporate life of different states; ask me about problem solving and preparation, software development and system design, and educational help; email mukherjeerounak10@gmail.com; connect on LinkedIn, LeetCode, GeeksforGeeks, Telegram and Email" />
 </p>
 <!-- <img align="right" alt="Coding" width="400" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGpwcXQ4ZTF5ODU1eWRheW41djVzNjBiYXA4NWZ2cXp4aHlvcDNjeiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SWoSkN6DxTszqIKEqv/giphy.gif" > -->
-<br>
 
-## ❤Connect with me 
-<p align="left">
-    <a href="https://leetcode.com/Rounak_007/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="mukherjeerounak10" height="30" width="40" /></a>
-    <a href="https://www.linkedin.com/in/rounak00/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Rounak Mukherjee" height="30" width="40" /></a>
-    <a href="https://auth.geeksforgeeks.org/user/mukherjeerounak10/practice/" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="geeksforgeeks" height="30" width="40" /></a>
-    <a href="https://t.me/Ghost0078" target="_blank">
-  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Telegram.svg"
-       alt="Telegram"
-       height="30"
-       width="40" /></a>
-        <a href="mailto:mukherjeerounak10@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg"
-         alt="Gmail"
-         height="30"
-         width="40" /></a>
-</p>
 <br>
 
 ## 🚀 Languages and Tools
