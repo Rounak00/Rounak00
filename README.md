@@ -46,20 +46,21 @@
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-06.gif" height="64" title="Jun 2022" alt="Jun 2022"/>
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-05.gif" height="64" title="May 2022" alt="May 2022"/>
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-04.gif" height="64" title="Apr 2022" alt="Apr 2022"/>
-  <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="64" title="Algorithm I" alt="Algorithm I" />
+   <img
+  src="https://raw.githubusercontent.com/NandiSoham/Leetcode-SQL-50-Solutions/main/Top_SQL_50.gif"
+  height="64"
+  title="Top SQL 50 Badge"
+  alt="Top SQL 50"
+/>
   <br />
+  <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="64" title="Algorithm I" alt="Algorithm I" />
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_II.png" height="64" title="Algorithm II" alt="Algorithm II" />
   <img src="https://assets.leetcode.com/static_assets/others/DS_I.png" height="64" title="Data Structure I" alt="Data Structure I" />
   <img src="https://assets.leetcode.com/static_assets/others/DS_II.png" height="64" title="Data Structure II" alt="Data Structure II" />
   <img src="https://assets.leetcode.com/static_assets/others/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE_%E5%85%A5%E9%97%A8.png" height="64" title="Binary Search I" alt="Binary Search I" />
   <img src="https://assets.leetcode.com/static_assets/others/%E7%BC%96%E7%A8%8B%E8%83%BD%E5%8A%9B_%E5%85%A5%E9%97%A8.png" height="64" title="Programming Skills I" alt="Programming Skills I" />
   <img src="https://assets.leetcode.com/static_assets/others/%E7%BC%96%E7%A8%8B%E8%83%BD%E5%8A%9B_%E5%9F%BA%E7%A1%80.png" height="64" title="Programming Skills II" alt="Programming Skills II" />
-  <img
-  src="https://raw.githubusercontent.com/NandiSoham/Leetcode-SQL-50-Solutions/main/Top_SQL_50.gif"
-  height="64"
-  title="Top SQL 50 Badge"
-  alt="Top SQL 50"
-/>
+ 
 </p>
 
 <p align="center">
