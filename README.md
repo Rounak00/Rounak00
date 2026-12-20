@@ -2,28 +2,13 @@
   Rounak Mukherjee · GitHub profile README · "Blueprint Terminal" theme
   Every animated section is a self-contained SVG in ./assets (GitHub strips CSS/JS from READMEs,
   but animations inside SVG files still play).
-  Numbers in assets/trophies.svg and assets/stats.svg are a snapshot from Dec 2026:
+  Numbers in assets/bottom.svg (trophies + stats) are a snapshot from Dec 2026:
   open the file and edit the text (e.g. "2.4K", "593 pt") to update them.
 -->
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Rounak Mukherjee — Full Stack Developer @ Marko & Brando · Software Engineer · Problem Solver · System Architect" />
+  <img src="./assets/top.svg" width="100%" alt="Rounak Mukherjee — Full Stack Developer @ Marko & Brando · Software Engineer · Problem Solver · System Architect. rounak.system: Frontend, Gateway, AI layer, Services, Data and Infra drawn as an architecture diagram" />
 </p>
-
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=rounak00&label=profile%20views&color=1d4ed8&style=for-the-badge" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="./assets/system.svg" width="100%" alt="rounak.system — Frontend, Gateway, AI layer, Services, Data and Infra drawn as an architecture diagram" />
-</p>
-
-<p align="center">
-  <img src="./assets/intro.gif" width="48.5%" alt="Intro animation" />
-  <img src="./assets/about.svg" width="48.5%" alt="About me: Full Stack Developer @ Marko & Brando; exploring software engineering & corporate life across states; ask me about problem solving, system design and educational help; mail mukherjeerounak10@gmail.com" />
-</p>
-
-<img src="./assets/title-connect.svg" width="100%" alt="ssh connect" />
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rounak00/" target="_blank"><img src="./assets/connect/linkedin.svg" height="46" alt="LinkedIn" /></a>
@@ -35,10 +20,13 @@
 </p>
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Tech stack: C, C++, Java, JavaScript, TypeScript, Python, Go, React, Next.js, Redux, Zustand, TanStack Query, Tailwind, MUI, shadcn/ui, Ant Design, Bootstrap, Sass, Less, Styled Components, HTML5, CSS, Vite, Webpack, Babel, PWA, Node.js, Express, NestJS, Spring Boot, FastAPI, Laravel, Nginx, Redis, REST, GraphQL, WebSocket, Socket.IO, LangChain, LangGraph, LangSmith, Vercel AI SDK, Pinecone, Claude, Claude Code, Grok, Gemini, Hugging Face, MongoDB, PostgreSQL, MySQL, SQLite, Supabase, Prisma, Drizzle, TypeORM, Spring Data JPA, DBeaver, Linux, Docker, Kubernetes, GitHub Actions, AWS, Git, GitHub, GitLab, Bitbucket, Netlify, Heroku, Vercel, Render, VS Code, Chrome DevTools, Lighthouse, Postman, Insomnia, npm, Yarn, pnpm, Regex, YAML, Figma, Canva, WSL, PuTTY" />
+  <img src="./assets/intro.gif" width="48.5%" alt="Intro animation" />
+  <img src="./assets/about.svg" width="48.5%" alt="About me: Full Stack Developer @ Marko & Brando; exploring software engineering & corporate life across states; ask me about problem solving, system design and educational help; mail mukherjeerounak10@gmail.com" />
 </p>
 
-<img src="./assets/title-badges.svg" width="100%" alt="LeetCode badges" />
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack: C, C++, Java, JavaScript, TypeScript, Python, Go, React, Next.js, Redux, Zustand, TanStack Query, Tailwind, MUI, shadcn/ui, Ant Design, Bootstrap, Sass, Less, Styled Components, HTML5, CSS, Vite, Webpack, Babel, PWA, Node.js, Express, NestJS, Spring Boot, FastAPI, Laravel, Nginx, Redis, REST, GraphQL, WebSocket, Socket.IO, LangChain, LangGraph, LangSmith, Vercel AI SDK, Pinecone, Claude, Claude Code, Grok, Gemini, Hugging Face, MongoDB, PostgreSQL, MySQL, SQLite, Supabase, Prisma, Drizzle, TypeORM, Spring Data JPA, DBeaver, Linux, Docker, Kubernetes, GitHub Actions, AWS, Git, GitHub, GitLab, Bitbucket, Netlify, Heroku, Vercel, Render, VS Code, Chrome DevTools, Lighthouse, Postman, Insomnia, npm, Yarn, pnpm, Regex, YAML, Figma, Canva, WSL, PuTTY" />
+</p>
 
 <p align="center">
   <img src="https://assets.leetcode.com/static_assets/marketing/500.gif" height="72" title="500 Days Badge" alt="500 Days" />
@@ -70,14 +58,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/trophies.svg" width="100%" alt="GitHub trophies: Repositories SSS, Commits AAA, Experience AAA, Multi-language S, Followers A, Stars B, Pull requests B, Issues C" />
+  <img src="./assets/bottom.svg" width="100%" alt="GitHub trophies: Repositories SSS, Commits AAA, Experience AAA, Multi-language S, Followers A, Stars B, Pull requests B, Issues C. Stats: 2.4K total contributions, 2.3K commits, 48 repos contributed to, 24 stars, 12 PRs, rank A+. $ exit 0 · thanks for stopping by · built with love in India" />
 </p>
 
-<p align="center">
-  <img src="./assets/stats.svg" width="100%" alt="GitHub stats: 2.4K total contributions, 2.3K commits, contributed to 48 repos, 24 stars, 12 PRs, rank A+" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rounak00&bg_color=05142a&color=93c5fd&line=3b82f6&point=dbeafe&area=true&area_color=1d4ed8&hide_border=true&radius=10&custom_title=contribution%20activity" width="100%" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="$ exit 0 · thanks for stopping by · built with love in India" />
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=rounak00&label=profile%20views&color=1d4ed8&style=flat-square" alt="Profile views" />
 </p>
