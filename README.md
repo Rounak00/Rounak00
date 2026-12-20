@@ -37,16 +37,15 @@
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-03.gif" height="64" title="Mar LeetCoding Challenge 2023" alt="Mar 2023" />
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-02.gif" height="64" title="Feb LeetCoding Challenge 2023" alt="Feb 2023" />
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-01.gif" height="64" title="Jan LeetCoding Challenge 2023" alt="Jan 2023" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-12.png" height="64" title="Dec LeetCoding Challenge 2022" alt="Dec 2022" />
-  <br />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-11.png" height="64" title="Nov LeetCoding Challenge 2022" alt="Nov 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-10.png" height="64" title="Oct LeetCoding Challenge 2022" alt="Oct 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-9.png" height="64" title="Sep LeetCoding Challenge 2022" alt="Sep 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-8.png" height="64" title="Aug LeetCoding Challenge 2022" alt="Aug 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-7.png" height="64" title="Jul LeetCoding Challenge 2022" alt="Jul 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-6.png" height="64" title="Jun LeetCoding Challenge 2022" alt="Jun 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-5.png" height="64" title="May LeetCoding Challenge 2022" alt="May 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-4.png" height="64" title="Apr LeetCoding Challenge 2022" alt="Apr 2022" />
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-12.gif" height="64" title="Dec 2022" alt="Dec 2022" />
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-11.gif" height="64" title="Nov 2022" alt="Nov 2022" />
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-10.gif" height="64" title="Oct 2022" alt="Oct 2022" />
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-09.gif" height="64" title="Sep 2022" alt="Sep 2022"/>
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-08.gif" height="64" title="Aug 2022" alt="Aug 2022" />
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-07.gif" height="64" title="Jul 2022" alt="Jul 2022" />
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-06.gif" height="64" title="Jun 2022" alt="Jun 2022"/>
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-05.gif" height="64" title="May 2022" alt="May 2022"/>
+  <img src="https://leetcode.com/static/images/badges/2022/gif/2022-04.gif" height="64" title="Apr 2022" alt="Apr 2022"/>
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="64" title="Algorithm I" alt="Algorithm I" />
   <br />
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_II.png" height="64" title="Algorithm II" alt="Algorithm II" />
