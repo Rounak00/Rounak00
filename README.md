@@ -2,7 +2,7 @@
   Rounak Mukherjee · GitHub profile README · "Blueprint Terminal" theme
   Every animated section is a self-contained SVG in ./assets (GitHub strips CSS/JS from READMEs,
   but animations inside SVG files still play).
-  Numbers in assets/bottom.svg (trophies + stats) are a snapshot from Dec 2026:
+  Numbers in assets/bottom.svg (trophies, quests, city skyline, stats) are a snapshot from Dec 2026:
   open the file and edit the text (e.g. "2.4K", "593 pt") to update them.
 -->
 
@@ -21,7 +21,7 @@
 
 <p align="center">
   <img src="./assets/intro.gif" width="48.5%" alt="Intro animation" />
-  <img src="./assets/about.svg" width="48.5%" alt="About me: Full Stack Developer @ Marko & Brando; exploring software engineering & corporate life across states; ask me about problem solving, system design and educational help; mail mukherjeerounak10@gmail.com" />
+  <img src="./assets/about.svg" width="48.5%" alt="About me: A Passionate Software Engineer; exploring software engineering &amp; corporate life across states; ask me about problem solving, system design and educational help; always love new people and technologies" />
 </p>
 
 <p align="center">
@@ -29,36 +29,36 @@
 </p>
 
 <p align="center">
-  <img src="https://assets.leetcode.com/static_assets/marketing/500.gif" height="88" title="500 Days Badge" alt="500 Days" />
-  <img src="https://assets.leetcode.com/static_assets/marketing/365.gif" height="88" title="365 Days Badge" alt="365 Days" />
-  <img src="https://assets.leetcode.com/static_assets/marketing/2023-50.gif" height="88" title="50 Days Badge 2023" alt="50 Days 2023" />
-  <img src="https://assets.leetcode.com/static_assets/marketing/2023-100.gif" height="88" title="100 Days Badge 2023" alt="100 Days 2023" />
-  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2022/gif/2022-annual.gif" height="88" title="Annual Badge 2022" alt="Annual 2022" />
-  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-03.gif" height="88" title="Mar LeetCoding Challenge 2023" alt="Mar 2023" />
-  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-02.gif" height="88" title="Feb LeetCoding Challenge 2023" alt="Feb 2023" />
-  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-01.gif" height="88" title="Jan LeetCoding Challenge 2023" alt="Jan 2023" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/500.gif" height="64" title="500 Days Badge" alt="500 Days" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/365.gif" height="64" title="365 Days Badge" alt="365 Days" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/2023-50.gif" height="64" title="50 Days Badge 2023" alt="50 Days 2023" />
+  <img src="https://assets.leetcode.com/static_assets/marketing/2023-100.gif" height="64" title="100 Days Badge 2023" alt="100 Days 2023" />
+  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2022/gif/2022-annual.gif" height="64" title="Annual Badge 2022" alt="Annual 2022" />
+  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-03.gif" height="64" title="Mar LeetCoding Challenge 2023" alt="Mar 2023" />
+  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-02.gif" height="64" title="Feb LeetCoding Challenge 2023" alt="Feb 2023" />
+  <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-01.gif" height="64" title="Jan LeetCoding Challenge 2023" alt="Jan 2023" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-12.png" height="64" title="Dec LeetCoding Challenge 2022" alt="Dec 2022" />
   <br />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-12.png" height="88" title="Dec LeetCoding Challenge 2022" alt="Dec 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-11.png" height="88" title="Nov LeetCoding Challenge 2022" alt="Nov 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-10.png" height="88" title="Oct LeetCoding Challenge 2022" alt="Oct 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-9.png" height="88" title="Sep LeetCoding Challenge 2022" alt="Sep 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-8.png" height="88" title="Aug LeetCoding Challenge 2022" alt="Aug 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-7.png" height="88" title="Jul LeetCoding Challenge 2022" alt="Jul 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-6.png" height="88" title="Jun LeetCoding Challenge 2022" alt="Jun 2022" />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-5.png" height="88" title="May LeetCoding Challenge 2022" alt="May 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-11.png" height="64" title="Nov LeetCoding Challenge 2022" alt="Nov 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-10.png" height="64" title="Oct LeetCoding Challenge 2022" alt="Oct 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-9.png" height="64" title="Sep LeetCoding Challenge 2022" alt="Sep 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-8.png" height="64" title="Aug LeetCoding Challenge 2022" alt="Aug 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-7.png" height="64" title="Jul LeetCoding Challenge 2022" alt="Jul 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-6.png" height="64" title="Jun LeetCoding Challenge 2022" alt="Jun 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-5.png" height="64" title="May LeetCoding Challenge 2022" alt="May 2022" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2022-4.png" height="64" title="Apr LeetCoding Challenge 2022" alt="Apr 2022" />
+  <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="64" title="Algorithm I" alt="Algorithm I" />
   <br />
-  <img src="https://leetcode.com/static/images/badges/dcc-2022-4.png" height="88" title="Apr LeetCoding Challenge 2022" alt="Apr 2022" />
-  <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="88" title="Algorithm I" alt="Algorithm I" />
-  <img src="https://assets.leetcode.com/static_assets/others/algorithm_II.png" height="88" title="Algorithm II" alt="Algorithm II" />
-  <img src="https://assets.leetcode.com/static_assets/others/DS_I.png" height="88" title="Data Structure I" alt="Data Structure I" />
-  <img src="https://assets.leetcode.com/static_assets/others/DS_II.png" height="88" title="Data Structure II" alt="Data Structure II" />
-  <img src="https://assets.leetcode.com/static_assets/others/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE_%E5%85%A5%E9%97%A8.png" height="88" title="Binary Search I" alt="Binary Search I" />
-  <img src="https://assets.leetcode.com/static_assets/others/%E7%BC%96%E7%A8%8B%E8%83%BD%E5%8A%9B_%E5%85%A5%E9%97%A8.png" height="88" title="Programming Skills I" alt="Programming Skills I" />
-  <img src="https://assets.leetcode.com/static_assets/others/%E7%BC%96%E7%A8%8B%E8%83%BD%E5%8A%9B_%E5%9F%BA%E7%A1%80.png" height="88" title="Programming Skills II" alt="Programming Skills II" />
+  <img src="https://assets.leetcode.com/static_assets/others/algorithm_II.png" height="64" title="Algorithm II" alt="Algorithm II" />
+  <img src="https://assets.leetcode.com/static_assets/others/DS_I.png" height="64" title="Data Structure I" alt="Data Structure I" />
+  <img src="https://assets.leetcode.com/static_assets/others/DS_II.png" height="64" title="Data Structure II" alt="Data Structure II" />
+  <img src="https://assets.leetcode.com/static_assets/others/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE_%E5%85%A5%E9%97%A8.png" height="64" title="Binary Search I" alt="Binary Search I" />
+  <img src="https://assets.leetcode.com/static_assets/others/%E7%BC%96%E7%A8%8B%E8%83%BD%E5%8A%9B_%E5%85%A5%E9%97%A8.png" height="64" title="Programming Skills I" alt="Programming Skills I" />
+  <img src="https://assets.leetcode.com/static_assets/others/%E7%BC%96%E7%A8%8B%E8%83%BD%E5%8A%9B_%E5%9F%BA%E7%A1%80.png" height="64" title="Programming Skills II" alt="Programming Skills II" />
 </p>
 
 <p align="center">
-  <img src="./assets/bottom.svg" width="100%" alt="GitHub trophies: Repositories SSS, Commits AAA, Experience AAA, Multi-language S, Followers A, Stars B, Pull requests B, Issues C. Stats: 2.4K total contributions, 2.3K commits, 48 repos contributed to, 24 stars, 12 PRs, rank A+. $ exit 0 · thanks for stopping by · built with love in India" />
+  <img src="./assets/bottom.svg" width="100%" alt="Trophy ranks (Repositories SSS to Reviews), quest log, rounak.city skyline of 606 contributions, stat tiles and footer" />
 </p>
 
 <p align="right">
