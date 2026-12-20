@@ -34,6 +34,7 @@
   <img src="https://assets.leetcode.com/static_assets/marketing/2023-50.gif" height="64" title="50 Days Badge 2023" alt="50 Days 2023" />
   <img src="https://assets.leetcode.com/static_assets/marketing/2023-100.gif" height="64" title="100 Days Badge 2023" alt="100 Days 2023" />
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2022/gif/2022-annual.gif" height="64" title="Annual Badge 2022" alt="Annual 2022" />
+  <br />
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-03.gif" height="64" title="Mar LeetCoding Challenge 2023" alt="Mar 2023" />
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-02.gif" height="64" title="Feb LeetCoding Challenge 2023" alt="Feb 2023" />
   <img src="https://assets.leetcode.com/static_assets/public/images/badges/2023/gif/2023-01.gif" height="64" title="Jan LeetCoding Challenge 2023" alt="Jan 2023" />
@@ -46,13 +47,8 @@
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-06.gif" height="64" title="Jun 2022" alt="Jun 2022"/>
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-05.gif" height="64" title="May 2022" alt="May 2022"/>
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-04.gif" height="64" title="Apr 2022" alt="Apr 2022"/>
-   <img
-  src="https://raw.githubusercontent.com/NandiSoham/Leetcode-SQL-50-Solutions/main/Top_SQL_50.gif"
-  height="64"
-  title="Top SQL 50 Badge"
-  alt="Top SQL 50"
-/>
   <br />
+  <img src="https://raw.githubusercontent.com/NandiSoham/Leetcode-SQL-50-Solutions/main/Top_SQL_50.gif" height="64" title="Top SQL 50 Badge" alt="Top SQL 50"/>
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="64" title="Algorithm I" alt="Algorithm I" />
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_II.png" height="64" title="Algorithm II" alt="Algorithm II" />
   <img src="https://assets.leetcode.com/static_assets/others/DS_I.png" height="64" title="Data Structure I" alt="Data Structure I" />
