@@ -49,6 +49,10 @@
   <img src="https://leetcode.com/static/images/badges/2022/gif/2022-04.gif" height="64" title="Apr 2022" alt="Apr 2022"/>
   <br />
   <img src="https://raw.githubusercontent.com/NandiSoham/Leetcode-SQL-50-Solutions/main/Top_SQL_50.gif" height="64" title="Top SQL 50 Badge" alt="Top SQL 50"/>
+  <img src="https://assets.leetcode.com/static_assets/others/Introduction_to_Pandas.gif"
+     height="64"
+     title="Introduction to Pandas"
+     alt="Introduction to Pandas" />
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_I.png" height="64" title="Algorithm I" alt="Algorithm I" />
   <img src="https://assets.leetcode.com/static_assets/others/algorithm_II.png" height="64" title="Algorithm II" alt="Algorithm II" />
   <img src="https://assets.leetcode.com/static_assets/others/DS_I.png" height="64" title="Data Structure I" alt="Data Structure I" />
