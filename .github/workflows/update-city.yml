@@ -1,0 +1,38 @@
+name: Update rounak.city
+
+on:
+  schedule:
+    # GitHub cron is in UTC
+    - cron: "47 17 * * *" # 11:17 PM IST, before the day ends
+    - cron: "43 0 * * *" # 6:13 AM IST, picks up anything pushed late at night
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-city
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Redraw the city
+        run: node scripts/update-city.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if something changed
+        run: |
+          git add assets/bottom.svg README.md
+          if git diff --cached --quiet; then
+            echo "Already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update rounak.city contributions"
+          git pull --rebase
+          git push
