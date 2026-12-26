@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/bottom.svg" width="100%" alt="Trophy ranks (Repositories SSS to Reviews), quest log, rounak.city skyline of 572 contributions, stat tiles and footer" />
+  <img src="./assets/bottom.svg" width="100%" alt="Trophy ranks (Repositories SSS to Reviews), quest log, rounak.city skyline of 574 contributions, stat tiles and footer" />
 </p>
 
 <p align="right">
